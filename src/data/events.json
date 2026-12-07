@@ -50,5 +50,14 @@
     "uploadUntil": "20260723",
     "deleteAfter": "20261020",
     "createdAt": "2026-07-19T13:49:38.812Z"
+  },
+  "f232bc7b": {
+    "title": "accesstest2",
+    "date": "20261209",
+    "storageFolder": "20261209_accesstest2_f232bc7b",
+    "eventVariant": "wedding",
+    "uploadUntil": "20261212",
+    "deleteAfter": "20270309",
+    "createdAt": "2026-12-07T16:15:45.800Z"
   }
 }
