@@ -59,5 +59,14 @@
     "uploadUntil": "20261212",
     "deleteAfter": "20270309",
     "createdAt": "2026-12-07T16:15:45.800Z"
+  },
+  "0ae71dbc": {
+    "title": "JuliUndSteffi",
+    "date": "20270101",
+    "storageFolder": "20270101_JuliUndSteffi_0ae71dbc",
+    "eventVariant": "wedding",
+    "uploadUntil": "20270104",
+    "deleteAfter": "20270401",
+    "createdAt": "2026-12-25T16:06:40.546Z"
   }
 }

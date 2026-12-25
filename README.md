@@ -17,6 +17,29 @@ All commands are run from the root of the project, from a terminal:
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `npm run astro -- --help` | Get help using the Astro CLI                     |
 
+## Neues Event anlegen
+
+Im Projektordner nach `npm install` ausführen:
+
+```sh
+npm run create-event
+```
+
+Das Skript fragt nacheinander nach:
+
+1. **Event-Titel / Brautpaar**, z. B. `Anna & Max`.
+2. **Variante:** `1` für Hochzeit (Standard, Enter genügt) oder `2` für Neutral.
+3. **Datum** ohne Trennzeichen im Format `YYYYMMDD`, z. B. `20260815` für den 15. August 2026.
+
+Das Skript vergibt eine Event-ID, speichert das Event in `src/data/events.json`
+und zeigt die Event-URL im Terminal an. QR-Code und QR-Karte landen in `public/qr/`.
+Auf Windows muss für die Sicherungskopien auch `N:/Meine Ablage/PC2Handy_Videos/QRCodes`
+erreichbar sein.
+
+Für die Vorschau auf dem Handy im selben WLAN `npm run dev -- --host` starten
+und die angezeigte Netzwerkadresse mit dem Pfad `/fotos/<Event-ID>` öffnen.
+Der QR-Code verweist auf die Live-Website, nicht auf die lokale Vorschau.
+
 ## Deploying to Netlify
 
 [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/netlify-templates/astro-platform-starter)
